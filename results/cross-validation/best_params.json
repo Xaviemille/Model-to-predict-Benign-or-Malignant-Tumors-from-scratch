@@ -1,0 +1,20 @@
+{
+  "Logistic Regression": {
+    "learning_rate": 0.01,
+    "regularization": 0.001,
+    "num_iterations": 1000
+  },
+  "SVM": {
+    "learning_rate": 0.0001,
+    "lambda_param": 0.001,
+    "num_iterations": 1000
+  },
+  "KNN": {
+    "k": 3,
+    "distance_metric": "euclidean"
+  },
+  "Decision Tree": {
+    "max_depth": 4,
+    "min_samples_split": 2
+  }
+}

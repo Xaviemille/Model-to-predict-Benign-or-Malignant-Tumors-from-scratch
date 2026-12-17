@@ -1,0 +1,17 @@
+k,distance_metric,accuracy
+1,euclidean,0.9469
+1,manhattan,0.9735
+3,euclidean,0.9469
+3,manhattan,0.9646
+5,euclidean,0.9292
+5,manhattan,0.9381
+7,euclidean,0.9292
+7,manhattan,0.9381
+9,euclidean,0.9292
+9,manhattan,0.9469
+11,euclidean,0.9381
+11,manhattan,0.9381
+15,euclidean,0.9381
+15,manhattan,0.9381
+19,euclidean,0.9381
+19,manhattan,0.9381
